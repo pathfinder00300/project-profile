@@ -57,7 +57,8 @@ section>span{display: block; font-size: var(--font-14); font-weight: 700; color:
 section>h3{font-size: var(--font-22); font-weight: 700; margin-bottom: 18px; color: #333;}
 section .card_content dl{display: grid; grid-template-columns: 90px 1fr; gap: 30px; align-items: center; padding: 14px 0; border-top: 1px solid #e3e3e3;}
 section .card_content dl dt{font-size: var(--font-14); font-weight: 700; color: #666;}
-section .card_content dl dd{font-size: var(--font-14); color: #333;}
+section .card_content dl dd{font-size: var(--font-14); font-weight: 500; color: #333;}
+section .card_content dl dd span{display: block; color: #999;}
 
 .profile{margin-top: 40px;}
 .profile>span{display: block; font-size: var(--font-14); font-weight: 700; color: #FD4539; margin-bottom: 10px;}
@@ -72,8 +73,10 @@ section .card_content dl dd{font-size: var(--font-14); color: #333;}
 #contentArea .top_intro span{display: block; font-size: var(--font-14); font-weight: 700; color: #fff; margin-bottom: 20px;}
 #contentArea .top_intro h2{font-size: var(--font-32); font-weight: 700; color: #fff; margin-bottom: 5px;}
 #contentArea .top_intro p{font-size: var(--font-16); font-weight: 500; color: #fff;}
-#contentArea .training{grid-column: 1/-1;}
+
+#contentArea .exp{grid-column: 1/-1;}
 #contentArea .skill{grid-column: 1/-1;}
+#contentArea .skill_icon{display: flex; gap: 10px; margin-bottom: 10px;}
 #contentArea .portfolio{grid-column: 1/-1;}
 #contentArea .portfolio ul{display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;}
 #contentArea .portfolio ul li{background: #fff; padding: 30px 20px; border-radius: 20px;}
